@@ -1,0 +1,1176 @@
+{
+  "lessons": [
+    {
+      "id": "phan-so",
+      "grade": 4,
+      "skill": "fraction",
+      "title": "Fractions: parts of a whole",
+      "short": "From a cake to equal parts.",
+      "icon": "◒",
+      "color": "mint",
+      "minutes": 12,
+      "objective": "Read fractions and identify the numerator and denominator.",
+      "theory": [
+        "The fraction a/b represents a parts of a whole divided into b equal parts. The denominator b must not be zero.",
+        "The numerator is the top number (a): the number of selected parts. The denominator is the bottom number (b): the total number of equal parts in one whole.",
+        "If the pieces are not equal, simply counting them is not enough to write the fraction."
+      ],
+      "example": {
+        "title": "A cake is cut into 8 equal slices. You eat 3 slices.",
+        "steps": [
+          "Treat the entire cake as one whole.",
+          "There are 8 equal slices → the denominator is 8.",
+          "You ate 3 slices → the numerator is 3.",
+          "The fraction eaten is 3/8; the fraction remaining is 5/8."
+        ]
+      },
+      "questions": [
+        {
+          "id": "f1",
+          "skill": "fraction",
+          "text": "What is the denominator of 3/7?",
+          "options": [
+            "3",
+            "7",
+            "10",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "The denominator is below the fraction bar: 7 is the number of equal parts in one whole."
+        },
+        {
+          "id": "f2",
+          "skill": "fraction",
+          "text": "A cake is cut into 6 equal slices and 2 are eaten. The fraction eaten is:",
+          "options": [
+            "6/2",
+            "2/4",
+            "2/6",
+            "4/6"
+          ],
+          "answer": 2,
+          "explain": "You ate 2 of the 6 equal slices, so write 2/6."
+        },
+        {
+          "id": "f3",
+          "skill": "fraction",
+          "text": "A paper strip has 5 equal squares. You shade 4. The unshaded fraction is:",
+          "options": [
+            "4/5",
+            "1/5",
+            "5/4",
+            "1/4"
+          ],
+          "answer": 1,
+          "explain": "There are 5 − 4 = 1 unshaded squares, which is 1/5 of the strip."
+        }
+      ]
+    },
+    {
+      "id": "rut-gon",
+      "grade": 4,
+      "skill": "equivalent",
+      "title": "Equivalent fractions & simplifying",
+      "short": "Different forms, the same value.",
+      "icon": "≡",
+      "color": "sand",
+      "minutes": 15,
+      "objective": "Make equivalent fractions and reduce them to their simplest form.",
+      "theory": [
+        "Multiplying the numerator and denominator by the same non-zero natural number gives an equivalent fraction.",
+        "To simplify, divide the numerator and denominator by the same non-zero common factor.",
+        "In simplest form, the numerator and denominator have no common factor greater than 1."
+      ],
+      "example": {
+        "title": "Simplify 12/18.",
+        "steps": [
+          "Find a common factor of 12 and 18: both are divisible by 6.",
+          "Divide both by 6: (12 ÷ 6)/(18 ÷ 6) = 2/3.",
+          "2 and 3 have no common factor greater than 1, so 2/3 is in its simplest form."
+        ]
+      },
+      "questions": [
+        {
+          "id": "e1",
+          "skill": "equivalent",
+          "text": "Which fraction is equivalent to 1/2?",
+          "options": [
+            "2/3",
+            "2/4",
+            "1/4",
+            "3/4"
+          ],
+          "answer": 1,
+          "explain": "Multiplying the numerator and denominator of 1/2 by 2 gives 2/4."
+        },
+        {
+          "id": "e2",
+          "skill": "simplify",
+          "text": "Reduce 9/12 to its simplest form.",
+          "options": [
+            "3/4",
+            "1/2",
+            "3/6",
+            "9/6"
+          ],
+          "answer": 0,
+          "explain": "Divide both numerator and denominator by 3: 9/12 = 3/4."
+        },
+        {
+          "id": "e3",
+          "skill": "equivalent",
+          "text": "Fill in the missing number: 2/3 = ?/12.",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "explain": "The denominator 3 is multiplied by 4 to make 12, so multiply the numerator 2 by 4 to make 8."
+        }
+      ]
+    },
+    {
+      "id": "quy-dong",
+      "grade": 4,
+      "skill": "common",
+      "title": "Common denominators",
+      "short": "Put fractions on the same scale.",
+      "icon": "⇄",
+      "color": "blue",
+      "minutes": 15,
+      "objective": "Find a common denominator without changing the fractions' values.",
+      "theory": [
+        "Finding a common denominator means rewriting fractions with the same denominator while keeping their values unchanged.",
+        "The product of the two denominators works as a common denominator. Using their lowest common multiple often makes the calculation easier.",
+        "Multiply the numerator by the same factor as the denominator."
+      ],
+      "example": {
+        "title": "Give 1/3 and 1/4 a common denominator.",
+        "steps": [
+          "Choose 12 as the common denominator because it is divisible by both 3 and 4.",
+          "1/3 = (1 × 4)/(3 × 4) = 4/12.",
+          "1/4 = (1 × 3)/(4 × 3) = 3/12.",
+          "Both new fractions have denominator 12."
+        ]
+      },
+      "questions": [
+        {
+          "id": "c1",
+          "skill": "common",
+          "text": "The lowest common denominator of 1/4 and 1/6 is:",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "24"
+          ],
+          "answer": 2,
+          "explain": "12 is the smallest positive number divisible by both 4 and 6."
+        },
+        {
+          "id": "c2",
+          "skill": "common",
+          "text": "Write 2/5 with denominator 20.",
+          "options": [
+            "2/20",
+            "4/20",
+            "8/20",
+            "10/20"
+          ],
+          "answer": 2,
+          "explain": "Since 5 × 4 = 20, calculate 2 × 4 = 8. The result is 8/20."
+        },
+        {
+          "id": "c3",
+          "skill": "compare",
+          "text": "Which fraction is greater: 2/3 or 3/4?",
+          "options": [
+            "2/3",
+            "3/4",
+            "They are equal",
+            "They cannot be compared"
+          ],
+          "answer": 1,
+          "explain": "2/3 = 8/12 and 3/4 = 9/12. Since 9 > 8, 3/4 is greater."
+        }
+      ]
+    },
+    {
+      "id": "cong-phan-so",
+      "grade": 5,
+      "skill": "add",
+      "title": "Adding and subtracting fractions",
+      "short": "Find a common denominator, then add or subtract.",
+      "icon": "＋",
+      "color": "mint",
+      "minutes": 18,
+      "objective": "Add and subtract fractions with the same or different denominators.",
+      "theory": [
+        "Same denominator: add or subtract the numerators and keep the denominator.",
+        "Different denominators: find a common denominator first, then work with the numerators.",
+        "Simplify the result if possible. Do not add the denominators together."
+      ],
+      "example": {
+        "title": "Calculate 1/2 + 1/3.",
+        "steps": [
+          "A common denominator of 2 and 3 is 6.",
+          "Rewrite: 1/2 = 3/6 and 1/3 = 2/6.",
+          "Add the numerators and keep the denominator: 3/6 + 2/6 = (3 + 2)/6 = 5/6.",
+          "5/6 is already in its simplest form."
+        ]
+      },
+      "questions": [
+        {
+          "id": "a1",
+          "skill": "add",
+          "text": "1/2 + 1/4 = ?",
+          "options": [
+            "2/6",
+            "3/4",
+            "1/8",
+            "2/4"
+          ],
+          "answer": 1,
+          "explain": "Rewrite 1/2 as 2/4. Then 2/4 + 1/4 = 3/4."
+        },
+        {
+          "id": "a2",
+          "skill": "add",
+          "text": "5/6 − 1/3 = ?",
+          "options": [
+            "4/3",
+            "2/3",
+            "1/2",
+            "4/6"
+          ],
+          "answer": 2,
+          "explain": "1/3 = 2/6, so 5/6 − 2/6 = 3/6 = 1/2."
+        },
+        {
+          "id": "a3",
+          "skill": "add",
+          "text": "2/5 + 1/5 = ?",
+          "options": [
+            "3/10",
+            "3/5",
+            "2/25",
+            "1/5"
+          ],
+          "answer": 1,
+          "explain": "Both denominators are 5. Add the numerators: 2 + 1 = 3. The result is 3/5."
+        }
+      ]
+    },
+    {
+      "id": "nhan-chia",
+      "grade": 5,
+      "skill": "multiply",
+      "title": "Multiplying and dividing fractions",
+      "short": "Explore multiplication and reciprocals, step by step.",
+      "icon": "×",
+      "color": "rose",
+      "minutes": 18,
+      "objective": "Multiply two fractions and divide by a non-zero fraction.",
+      "theory": [
+        "To multiply fractions, multiply numerator by numerator and denominator by denominator.",
+        "To divide by a non-zero fraction, multiply by its reciprocal.",
+        "The reciprocal of a/b is b/a, provided a and b are both non-zero."
+      ],
+      "example": {
+        "title": "Calculate 2/3 ÷ 4/5.",
+        "steps": [
+          "The reciprocal of 4/5 is 5/4.",
+          "Change division to multiplication: 2/3 × 5/4.",
+          "Multiply the numerators and denominators: (2 × 5)/(3 × 4) = 10/12.",
+          "Simplify: 10/12 = 5/6."
+        ]
+      },
+      "questions": [
+        {
+          "id": "m1",
+          "skill": "multiply",
+          "text": "2/3 × 3/4 = ?",
+          "options": [
+            "1/2",
+            "5/7",
+            "6/7",
+            "2/4 × 3"
+          ],
+          "answer": 0,
+          "explain": "2 × 3 = 6 and 3 × 4 = 12, so 6/12 = 1/2."
+        },
+        {
+          "id": "m2",
+          "skill": "divide",
+          "text": "1/2 ÷ 1/4 = ?",
+          "options": [
+            "1/8",
+            "1/2",
+            "2",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "Multiply by the reciprocal: 1/2 × 4/1 = 4/2 = 2."
+        },
+        {
+          "id": "m3",
+          "skill": "multiply",
+          "text": "3/5 × 2/3 = ?",
+          "options": [
+            "6/8",
+            "2/5",
+            "5/8",
+            "1/5"
+          ],
+          "answer": 1,
+          "explain": "3/5 × 2/3 = 6/15 = 2/5."
+        }
+      ]
+    },
+    {
+      "id": "thap-phan",
+      "grade": 5,
+      "skill": "decimal",
+      "title": "Getting to know decimals",
+      "short": "Understand tenths and hundredths.",
+      "icon": "0.1",
+      "color": "blue",
+      "minutes": 12,
+      "objective": "Convert decimal fractions and compare decimal numbers.",
+      "theory": [
+        "A decimal has a whole-number part and a fractional part, separated by a decimal point in English notation.",
+        "The first digit after the decimal point is the tenths digit; the next is the hundredths digit.",
+        "When adding or subtracting decimals, line up the decimal points."
+      ],
+      "example": {
+        "title": "Calculate 1.25 + 0.7.",
+        "steps": [
+          "Write 0.7 as 0.70 so both numbers have the same number of decimal places.",
+          "Write 1.25 + 0.70 with the decimal points aligned.",
+          "Add as with whole numbers and keep the decimal point aligned: 1.95."
+        ]
+      },
+      "questions": [
+        {
+          "id": "d1",
+          "skill": "decimal",
+          "text": "Write 3/10 as a decimal:",
+          "options": [
+            "0.03",
+            "0.3",
+            "3.0",
+            "0.003"
+          ],
+          "answer": 1,
+          "explain": "3/10 is three tenths, written 0.3."
+        },
+        {
+          "id": "d2",
+          "skill": "decops",
+          "text": "1.2 + 0.35 = ?",
+          "options": [
+            "1.55",
+            "1.37",
+            "0.47",
+            "4.7"
+          ],
+          "answer": 0,
+          "explain": "1.20 + 0.35 = 1.55. Add digits in the same place-value columns."
+        },
+        {
+          "id": "d3",
+          "skill": "decimal",
+          "text": "Which number is the greatest?",
+          "options": [
+            "0.09",
+            "0.9",
+            "0.19",
+            "0.29"
+          ],
+          "answer": 1,
+          "explain": "0.9 = 0.90 has nine tenths, so it is greater than the other three numbers."
+        }
+      ]
+    },
+    {
+      "id": "phan-tram",
+      "grade": 5,
+      "skill": "percent",
+      "title": "Percentages in everyday life",
+      "short": "Understand discounts and calculate a share of an amount.",
+      "icon": "%",
+      "color": "sand",
+      "minutes": 15,
+      "objective": "Understand percentages and find p% of a number.",
+      "theory": [
+        "1% means 1/100. For example, 25% = 25/100 = 1/4.",
+        "To find p% of a number A, calculate A × p ÷ 100.",
+        "For a p% discount, calculate the amount saved, then subtract it from the original price."
+      ],
+      "example": {
+        "title": "A notebook costs VND 20,000 with a 10% discount (hypothetical figures).",
+        "steps": [
+          "Discount: 20,000 × 10 ÷ 100 = VND 2,000.",
+          "Discounted price: 20,000 − 2,000 = VND 18,000.",
+          "Check: a 10% discount means paying 90% of the original price."
+        ]
+      },
+      "questions": [
+        {
+          "id": "p1",
+          "skill": "percent",
+          "text": "What is 25% of 80?",
+          "options": [
+            "25",
+            "40",
+            "20",
+            "60"
+          ],
+          "answer": 2,
+          "explain": "80 × 25 ÷ 100 = 20."
+        },
+        {
+          "id": "p2",
+          "skill": "percent",
+          "text": "What is 1/2 as a percentage?",
+          "options": [
+            "20%",
+            "25%",
+            "50%",
+            "100%"
+          ],
+          "answer": 2,
+          "explain": "1/2 = 50/100 = 50%."
+        },
+        {
+          "id": "p3",
+          "skill": "percent",
+          "text": "A shirt costs VND 100,000 with 20% off. What is the discounted price?",
+          "options": [
+            "VND 20,000",
+            "VND 80,000",
+            "VND 120,000",
+            "VND 90,000"
+          ],
+          "answer": 1,
+          "explain": "The discount is 100,000 × 20/100 = 20,000, leaving VND 80,000 to pay."
+        }
+      ]
+    },
+    {
+      "id": "dien-tich",
+      "grade": 4,
+      "skill": "area",
+      "title": "Rectangle perimeter & area",
+      "short": "Measure a fence and count squares in a garden.",
+      "icon": "▧",
+      "color": "mint",
+      "minutes": 15,
+      "objective": "Distinguish perimeter from area and use the correct units.",
+      "theory": [
+        "Perimeter is the distance around a shape. For a rectangle, P = 2 × (length + width).",
+        "Area measures the surface inside a shape. For a rectangle, S = length × width.",
+        "Convert to the same units before calculating. Perimeter uses cm or m; area uses cm² or m²."
+      ],
+      "example": {
+        "title": "A rectangular vegetable garden is 6 m long and 4 m wide (hypothetical measurements).",
+        "steps": [
+          "Perimeter: P = 2 × (6 + 4) = 20 m.",
+          "Area: S = 6 × 4 = 24 m².",
+          "20 m measures the boundary; 24 m² measures the growing space inside."
+        ]
+      },
+      "questions": [
+        {
+          "id": "g1",
+          "skill": "area",
+          "text": "A rectangle is 8 cm long and 3 cm wide. Its area is:",
+          "options": [
+            "11 cm²",
+            "22 cm²",
+            "24 cm²",
+            "24 cm"
+          ],
+          "answer": 2,
+          "explain": "S = 8 × 3 = 24 cm². Area is measured in square units."
+        },
+        {
+          "id": "g2",
+          "skill": "perimeter",
+          "text": "A rectangle is 5 m long and 2 m wide. Its perimeter is:",
+          "options": [
+            "10 m",
+            "7 m",
+            "14 m",
+            "14 m²"
+          ],
+          "answer": 2,
+          "explain": "P = 2 × (5 + 2) = 14 m."
+        },
+        {
+          "id": "g3",
+          "skill": "area",
+          "text": "A square has side length 4 cm. Its area is:",
+          "options": [
+            "8 cm²",
+            "16 cm²",
+            "12 cm²",
+            "4 cm²"
+          ],
+          "answer": 1,
+          "explain": "The square has length = width = 4 cm, so S = 4 × 4 = 16 cm²."
+        }
+      ]
+    },
+    {
+      "id": "so-nguyen",
+      "grade": 6,
+      "skill": "integer",
+      "title": "Integers & the number line",
+      "short": "Go beyond zero to explore negative numbers.",
+      "icon": "±",
+      "color": "rose",
+      "minutes": 15,
+      "objective": "Compare integers and carry out simple additions.",
+      "theory": [
+        "Integers include negative whole numbers, zero and positive whole numbers.",
+        "On a number line, a number to the right is greater than one to the left. For example, −2 > −5.",
+        "Add a positive number: move right. Add a negative number: move left."
+      ],
+      "example": {
+        "title": "The morning temperature is −2°C and rises by 5°C.",
+        "steps": [
+          "Start at −2 on the number line.",
+          "An increase of 5 means adding 5: move 5 units to the right.",
+          "−2 + 5 = 3. The new temperature is 3°C (hypothetical scenario)."
+        ]
+      },
+      "questions": [
+        {
+          "id": "i1",
+          "skill": "integer",
+          "text": "−3 + 7 = ?",
+          "options": [
+            "−10",
+            "10",
+            "4",
+            "−4"
+          ],
+          "answer": 2,
+          "explain": "Start at −3 and move 7 units right to reach 4."
+        },
+        {
+          "id": "i2",
+          "skill": "integer",
+          "text": "Which number is the smallest?",
+          "options": [
+            "−2",
+            "0",
+            "3",
+            "−5"
+          ],
+          "answer": 3,
+          "explain": "−5 is the furthest to the left on the number line."
+        },
+        {
+          "id": "i3",
+          "skill": "integer",
+          "text": "4 + (−6) = ?",
+          "options": [
+            "10",
+            "2",
+            "−2",
+            "−10"
+          ],
+          "answer": 2,
+          "explain": "Start at 4 and move 6 units left to reach −2."
+        }
+      ]
+    },
+    {
+      "id": "xac-suat",
+      "grade": 6,
+      "skill": "probability",
+      "title": "Experimental probability",
+      "short": "Flip a coin, observe and ask questions.",
+      "icon": "◈",
+      "color": "blue",
+      "minutes": 15,
+      "objective": "Find the ratio of occurrences to the total number of trials.",
+      "theory": [
+        "An experiment can have different outcomes. A coin flip has two: heads and tails.",
+        "The experimental probability of an outcome = number of times it occurs / total number of trials.",
+        "For a fair coin, the theoretical probability of heads is 1/2. A small experiment does not necessarily give exactly 1/2."
+      ],
+      "example": {
+        "title": "A coin is flipped 20 times with 12 heads (illustrative data).",
+        "steps": [
+          "There are 12 heads out of 20 flips.",
+          "Experimental ratio: 12/20 = 3/5 = 0.6 = 60%.",
+          "60% describes this experiment; it does not guarantee that the next flip will be heads."
+        ]
+      },
+      "questions": [
+        {
+          "id": "r1",
+          "skill": "probability",
+          "text": "10 flips give 4 heads. The experimental probability of heads is:",
+          "options": [
+            "4/6",
+            "4/10",
+            "6/10",
+            "1/4"
+          ],
+          "answer": 1,
+          "explain": "Divide 4 heads by the total of 10 flips."
+        },
+        {
+          "id": "r2",
+          "skill": "probability",
+          "text": "For a fair coin, the theoretical probability of heads is:",
+          "options": [
+            "0",
+            "1/4",
+            "1/2",
+            "1"
+          ],
+          "answer": 2,
+          "explain": "The two outcomes are equally likely, so each has probability 1/2."
+        },
+        {
+          "id": "r3",
+          "skill": "probability",
+          "text": "Must 10 coin flips give exactly 5 heads?",
+          "options": [
+            "Yes, always exactly 5",
+            "No, the number of heads can differ from 5",
+            "Always 10 heads",
+            "Always 0 heads"
+          ],
+          "answer": 1,
+          "explain": "Experimental results vary randomly. A probability of 1/2 does not guarantee exactly half in every set of trials."
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "phan-so-worksheet",
+      "lesson": "phan-so",
+      "grade": 4,
+      "topic": "fraction",
+      "type": "worksheet",
+      "title": "Worksheet · Fractions: parts of a whole",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Read fractions and identify the numerator and denominator."
+    },
+    {
+      "id": "phan-so-answers",
+      "lesson": "phan-so",
+      "grade": 4,
+      "topic": "fraction",
+      "type": "answers",
+      "title": "Answer · Fractions: parts of a whole",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Read fractions and identify the numerator and denominator."
+    },
+    {
+      "id": "rut-gon-worksheet",
+      "lesson": "rut-gon",
+      "grade": 4,
+      "topic": "equivalent",
+      "type": "worksheet",
+      "title": "Worksheet · Equivalent fractions & simplifying",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Make equivalent fractions and reduce them to their simplest form."
+    },
+    {
+      "id": "rut-gon-answers",
+      "lesson": "rut-gon",
+      "grade": 4,
+      "topic": "equivalent",
+      "type": "answers",
+      "title": "Answer · Equivalent fractions & simplifying",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Make equivalent fractions and reduce them to their simplest form."
+    },
+    {
+      "id": "quy-dong-worksheet",
+      "lesson": "quy-dong",
+      "grade": 4,
+      "topic": "common",
+      "type": "worksheet",
+      "title": "Worksheet · Common denominators",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Find a common denominator without changing the fractions' values."
+    },
+    {
+      "id": "quy-dong-answers",
+      "lesson": "quy-dong",
+      "grade": 4,
+      "topic": "common",
+      "type": "answers",
+      "title": "Answer · Common denominators",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Find a common denominator without changing the fractions' values."
+    },
+    {
+      "id": "cong-phan-so-worksheet",
+      "lesson": "cong-phan-so",
+      "grade": 5,
+      "topic": "add",
+      "type": "worksheet",
+      "title": "Worksheet · Adding and subtracting fractions",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Add and subtract fractions with the same or different denominators."
+    },
+    {
+      "id": "cong-phan-so-answers",
+      "lesson": "cong-phan-so",
+      "grade": 5,
+      "topic": "add",
+      "type": "answers",
+      "title": "Answer · Adding and subtracting fractions",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Add and subtract fractions with the same or different denominators."
+    },
+    {
+      "id": "nhan-chia-worksheet",
+      "lesson": "nhan-chia",
+      "grade": 5,
+      "topic": "multiply",
+      "type": "worksheet",
+      "title": "Worksheet · Multiplying and dividing fractions",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Multiply two fractions and divide by a non-zero fraction."
+    },
+    {
+      "id": "nhan-chia-answers",
+      "lesson": "nhan-chia",
+      "grade": 5,
+      "topic": "multiply",
+      "type": "answers",
+      "title": "Answer · Multiplying and dividing fractions",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Multiply two fractions and divide by a non-zero fraction."
+    },
+    {
+      "id": "thap-phan-worksheet",
+      "lesson": "thap-phan",
+      "grade": 5,
+      "topic": "decimal",
+      "type": "worksheet",
+      "title": "Worksheet · Getting to know decimals",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Convert decimal fractions and compare decimal numbers."
+    },
+    {
+      "id": "thap-phan-answers",
+      "lesson": "thap-phan",
+      "grade": 5,
+      "topic": "decimal",
+      "type": "answers",
+      "title": "Answer · Getting to know decimals",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Convert decimal fractions and compare decimal numbers."
+    },
+    {
+      "id": "phan-tram-worksheet",
+      "lesson": "phan-tram",
+      "grade": 5,
+      "topic": "percent",
+      "type": "worksheet",
+      "title": "Worksheet · Percentages in everyday life",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Understand percentages and find p% of a number."
+    },
+    {
+      "id": "phan-tram-answers",
+      "lesson": "phan-tram",
+      "grade": 5,
+      "topic": "percent",
+      "type": "answers",
+      "title": "Answer · Percentages in everyday life",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Understand percentages and find p% of a number."
+    },
+    {
+      "id": "dien-tich-worksheet",
+      "lesson": "dien-tich",
+      "grade": 4,
+      "topic": "area",
+      "type": "worksheet",
+      "title": "Worksheet · Rectangle perimeter & area",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Distinguish perimeter from area and use the correct units."
+    },
+    {
+      "id": "dien-tich-answers",
+      "lesson": "dien-tich",
+      "grade": 4,
+      "topic": "area",
+      "type": "answers",
+      "title": "Answer · Rectangle perimeter & area",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Distinguish perimeter from area and use the correct units."
+    },
+    {
+      "id": "so-nguyen-worksheet",
+      "lesson": "so-nguyen",
+      "grade": 6,
+      "topic": "integer",
+      "type": "worksheet",
+      "title": "Worksheet · Integers & the number line",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Compare integers and carry out simple additions."
+    },
+    {
+      "id": "so-nguyen-answers",
+      "lesson": "so-nguyen",
+      "grade": 6,
+      "topic": "integer",
+      "type": "answers",
+      "title": "Answer · Integers & the number line",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Compare integers and carry out simple additions."
+    },
+    {
+      "id": "xac-suat-worksheet",
+      "lesson": "xac-suat",
+      "grade": 6,
+      "topic": "probability",
+      "type": "worksheet",
+      "title": "Worksheet · Experimental probability",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Find the ratio of occurrences to the total number of trials."
+    },
+    {
+      "id": "xac-suat-answers",
+      "lesson": "xac-suat",
+      "grade": 6,
+      "topic": "probability",
+      "type": "answers",
+      "title": "Answer · Experimental probability",
+      "format": [
+        "PDF",
+        "DOCX"
+      ],
+      "author": "MathBridge AI · AI-assisted draft",
+      "license": "CC BY 4.0",
+      "review": "Awaiting teacher review",
+      "updated": "2026-12-10",
+      "objective": "Find the ratio of occurrences to the total number of trials."
+    }
+  ],
+  "skills": [
+    {
+      "id": "natural",
+      "name": "Natural numbers",
+      "prereqs": []
+    },
+    {
+      "id": "operations",
+      "name": "The four operations",
+      "prereqs": [
+        "natural"
+      ]
+    },
+    {
+      "id": "factors",
+      "name": "Factors and multiples",
+      "prereqs": [
+        "operations"
+      ]
+    },
+    {
+      "id": "fraction",
+      "name": "Understanding fractions",
+      "prereqs": [
+        "natural"
+      ]
+    },
+    {
+      "id": "equivalent",
+      "name": "Equivalent fractions",
+      "prereqs": [
+        "fraction",
+        "factors"
+      ]
+    },
+    {
+      "id": "simplify",
+      "name": "Simplifying fractions",
+      "prereqs": [
+        "equivalent"
+      ]
+    },
+    {
+      "id": "common",
+      "name": "Common denominators",
+      "prereqs": [
+        "equivalent",
+        "factors"
+      ]
+    },
+    {
+      "id": "compare",
+      "name": "Comparing fractions",
+      "prereqs": [
+        "common"
+      ]
+    },
+    {
+      "id": "add",
+      "name": "Adding and subtracting fractions",
+      "prereqs": [
+        "common"
+      ]
+    },
+    {
+      "id": "multiply",
+      "name": "Multiplying fractions",
+      "prereqs": [
+        "fraction",
+        "operations"
+      ]
+    },
+    {
+      "id": "divide",
+      "name": "Dividing fractions",
+      "prereqs": [
+        "multiply"
+      ]
+    },
+    {
+      "id": "decimal",
+      "name": "Decimals",
+      "prereqs": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "decops",
+      "name": "Calculating with decimals",
+      "prereqs": [
+        "decimal",
+        "operations"
+      ]
+    },
+    {
+      "id": "percent",
+      "name": "Percentages",
+      "prereqs": [
+        "decimal"
+      ]
+    },
+    {
+      "id": "ratio",
+      "name": "Ratios",
+      "prereqs": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "average",
+      "name": "Arithmetic mean",
+      "prereqs": [
+        "operations"
+      ]
+    },
+    {
+      "id": "perimeter",
+      "name": "Perimeter",
+      "prereqs": [
+        "operations"
+      ]
+    },
+    {
+      "id": "area",
+      "name": "Area",
+      "prereqs": [
+        "perimeter",
+        "multiply"
+      ]
+    },
+    {
+      "id": "volume",
+      "name": "Volume",
+      "prereqs": [
+        "area"
+      ]
+    },
+    {
+      "id": "integer",
+      "name": "Integers",
+      "prereqs": [
+        "natural"
+      ]
+    },
+    {
+      "id": "equation",
+      "name": "Simple equations",
+      "prereqs": [
+        "integer",
+        "operations"
+      ]
+    },
+    {
+      "id": "graph",
+      "name": "Reading graphs",
+      "prereqs": [
+        "decimal"
+      ]
+    },
+    {
+      "id": "probability",
+      "name": "Experimental probability",
+      "prereqs": [
+        "fraction"
+      ]
+    },
+    {
+      "id": "word",
+      "name": "Everyday maths",
+      "prereqs": [
+        "add",
+        "percent",
+        "area"
+      ]
+    }
+  ]
+}

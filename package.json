@@ -1,0 +1,15 @@
+{
+  "name": "mathbridge-ai",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline-first mathematics learning for grades 4\u20136",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check app.mjs && node --check data.mjs && node --check engine.mjs && node --check i18n.mjs && node --check sw.js && node --check server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
